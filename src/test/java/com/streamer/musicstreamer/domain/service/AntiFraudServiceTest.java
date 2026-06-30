@@ -2,7 +2,7 @@ package com.streamer.musicstreamer.domain.service;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
-import java.util.Optional;
+import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
@@ -35,7 +35,7 @@ class AntiFraudServiceTest {
     @Test
     void shouldRejectInvalidCard() {
         Card card = new Card("user-1", "4111111111111112", LocalDate.now().plusYears(1));
-        when(cardRepository.findByUserId("user-1")).thenReturn(Optional.of(card));
+        when(cardRepository.findByUserIdAndActiveTrue("user-1")).thenReturn(List.of(card));
         when(cardValidationService.isValid(card)).thenReturn(false);
 
         IllegalStateException ex = assertThrows(IllegalStateException.class, () -> antiFraudService.validateCard("user-1"));

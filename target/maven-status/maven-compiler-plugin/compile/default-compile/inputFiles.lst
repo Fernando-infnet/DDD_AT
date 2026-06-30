@@ -31,7 +31,10 @@
 /home/intra/Documents/FACULDADE/DDD/AT/src/main/java/com/streamer/musicstreamer/web/dto/CardResponse.java
 /home/intra/Documents/FACULDADE/DDD/AT/src/main/java/com/streamer/musicstreamer/web/dto/CreateSubscriptionRequest.java
 /home/intra/Documents/FACULDADE/DDD/AT/src/main/java/com/streamer/musicstreamer/web/dto/CreateUserRequest.java
+/home/intra/Documents/FACULDADE/DDD/AT/src/main/java/com/streamer/musicstreamer/web/dto/FavoriteTrackRequest.java
+/home/intra/Documents/FACULDADE/DDD/AT/src/main/java/com/streamer/musicstreamer/web/dto/PlaylistRequest.java
 /home/intra/Documents/FACULDADE/DDD/AT/src/main/java/com/streamer/musicstreamer/web/dto/PlaylistResponse.java
+/home/intra/Documents/FACULDADE/DDD/AT/src/main/java/com/streamer/musicstreamer/web/dto/PlaylistTrackRequest.java
 /home/intra/Documents/FACULDADE/DDD/AT/src/main/java/com/streamer/musicstreamer/web/dto/SubscriptionResponse.java
 /home/intra/Documents/FACULDADE/DDD/AT/src/main/java/com/streamer/musicstreamer/web/dto/TransactionResponse.java
 /home/intra/Documents/FACULDADE/DDD/AT/src/main/java/com/streamer/musicstreamer/web/dto/UserResponse.java

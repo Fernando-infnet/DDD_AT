@@ -2,7 +2,7 @@ package com.streamer.musicstreamer.domain.service;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
-import java.util.Optional;
+import java.util.List;
 
 import org.springframework.stereotype.Service;
 
@@ -23,15 +23,12 @@ public class AntiFraudService {
     }
 
     public void validateCard(String userId) {
-        Optional<Card> c = cardRepository.findByUserId(userId);
-        if (c.isEmpty()) {
+        List<Card> cards = cardRepository.findByUserIdAndActiveTrue(userId);
+        if (cards.isEmpty()) {
             throw new IllegalStateException("user-without-card");
         }
-        Card card = c.get();
-        if (!card.isActive()) {
-            throw new IllegalStateException("card-not-active");
-        }
-        if (!cardValidationService.isValid(card)) {
+        boolean hasValidCard = cards.stream().anyMatch(cardValidationService::isValid);
+        if (!hasValidCard) {
             throw new IllegalStateException("card-not-valid");
         }
     }
