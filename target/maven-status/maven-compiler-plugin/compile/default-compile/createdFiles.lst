@@ -1,0 +1,8 @@
+com/streamer/musicstreamer/domain/model/Playlist.class
+com/streamer/musicstreamer/domain/repository/UserRepository.class
+com/streamer/musicstreamer/domain/model/Card.class
+com/streamer/musicstreamer/domain/model/Subscription.class
+com/streamer/musicstreamer/domain/model/User.class
+com/streamer/musicstreamer/MusicStreamerApplication.class
+com/streamer/musicstreamer/domain/model/Favorite.class
+com/streamer/musicstreamer/domain/model/Transaction.class
