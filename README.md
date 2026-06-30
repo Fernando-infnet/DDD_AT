@@ -1,12 +1,18 @@
-# Music Streamer (minimal)
+# Music Streamer
 
-Projeto exemplo com Spring Boot, H2 e modelagem DDD para requisitos de streaming e antifraude.
+Projeto exemplo com Spring Boot, H2 e modelagem DDD para streaming e antifraude.
 
 Run:
 
 ```bash
 mvn spring-boot:run
 ```
+
+Regras antifraude implementadas em `AntiFraudService`:
+- usuário deve possuir cartão
+- cartão deve estar ativo
+- max 3 transações em 2 minutos
+- max 2 transações idênticas (valor+merchant) em 2 minutos
 
 Endpoints principais (REST):
 - POST /api/accounts -> criar usuário
@@ -16,10 +22,3 @@ Endpoints principais (REST):
 - POST /api/playlists/{userId} -> criar playlist
 - POST /api/playlists/{userId}/{playlistId}/tracks -> adicionar música
 - POST /api/favorites/{userId} -> favoritar música
-
-Regras antifraude implementadas em `AntiFraudService`:
-- usuário deve possuir cartão
-- cartão deve estar ativo
-- max 3 transações em 2 minutos
-- max 2 transações idênticas (valor+merchant) em 2 minutos
-# DDD_AT
